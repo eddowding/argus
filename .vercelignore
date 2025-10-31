@@ -1,0 +1,16 @@
+# Vercel Ignore File
+# Exclude worker app and other non-web files from Vercel deployment
+
+apps/worker/
+packages/database/migrations/
+node_modules/
+.git/
+*.log
+.env.local
+.env
+DEPLOYMENT.md
+railway.json
+README.md
+start.js
+package-lock.json
+pnpm-lock.yaml

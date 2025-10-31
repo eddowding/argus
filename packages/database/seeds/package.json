@@ -1,0 +1,12 @@
+{
+  "name": "@parentlog/demo-seeds",
+  "version": "1.0.0",
+  "description": "Demo account seed scripts for ParentLog sales demonstrations",
+  "scripts": {
+    "create": "tsx demo-sales-account.ts",
+    "process": "tsx process-demo-ai.ts",
+    "reset": "tsx reset-demo.ts",
+    "full": "npm run reset && npm run create && npm run process"
+  },
+  "private": true
+}
